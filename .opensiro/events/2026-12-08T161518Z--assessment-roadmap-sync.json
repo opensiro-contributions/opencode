@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "2026-12-08T161518Z--assessment-roadmap-sync",
+  "recorded_at": "2026-12-08T16:15:18Z",
+  "actor": "OpenSiro roadmap executor (AI-assisted)",
+  "kind": "DECISION",
+  "case_id": "opencode-session-collision-20261119",
+  "decision": "NO_GO / NO_USEFUL_CHANGE; accepted assessment reconciled; no external publication",
+  "evidence_urls": [
+    "https://github.com/opensiro/vsm-harness-index/blob/ac52a10a90a6a2cecc60ca17ada0c6c9d219a124/assessments/op/opencode.md",
+    "https://github.com/opensiro/vsm-harness-index/pull/3866",
+    "https://github.com/anomalyco/opencode/issues/65553#issuecomment-7478837893",
+    "https://github.com/anomalyco/opencode/commit/150db507851c021a902a25c0cf5333209b6351bf",
+    "https://github.com/opensiro-contributions/opencode/blob/27d99bb8e416d61ad91c8360bc4254cbaeb1be3f/.opensiro/issues/opencode-session-collision-20261119/roadmap.md"
+  ],
+  "next_action": "No new outreach; retain existing native solution; do not reopen prior proposal solely to seek C."
+}
